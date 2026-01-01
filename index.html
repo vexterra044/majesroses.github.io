@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majes Roses - Florería Elegante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #FFD700;
+            --dark-gold: #B8860B;
+            --rose-red: #DC143C;
+            --deep-black: #000000;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--deep-black) 0%, #1a1a1a 50%, var(--deep-black) 100%);
+        }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(220, 20, 60, 0.3);
+        }
+        
+        .text-gold {
+            color: var(--gold);
+        }
+        
+        .text-rose {
+            color: var(--rose-red);
+        }
+        
+        .bg-rose {
+            background-color: var(--rose-red);
+        }
+        
+        .border-gold {
+            border-color: var(--gold);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .pulse-gold {
+            animation: pulse-gold 2s infinite;
+        }
+        
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(255, 215, 0, 0.6); }
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen text-white">
+    <!-- Header -->
+    <header class="glass-effect sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-rose rounded-full flex items-center justify-center">
+                        <i class="fas fa-rose text-gold text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gold">Majes Roses</h1>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-gold transition-colors">Inicio</a>
+                    <a href="#productos" class="hover:text-gold transition-colors">Productos</a>
+                    <a href="#contacto" class="hover:text-gold transition-colors">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="floating absolute top-20 left-10 text-rose text-6xl">🌹</div>
+            <div class="floating absolute top-40 right-20 text-gold text-4xl" style="animation-delay: 1s;">✨</div>
+            <div class="floating absolute bottom-40 left-20 text-rose text-5xl" style="animation-delay: 2s;">🌹</div>
+            <div class="floating absolute bottom-20 right-10 text-gold text-3xl" style="animation-delay: 0.5s;">💫</div>
+        </div>
+        
+        <div class="text-center z-10 max-w-4xl mx-auto px-4">
+            <h2 class="text-6xl md:text-8xl font-bold mb-6 text-gold">Majes Roses</h2>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300">Entregas a cualquier domicilio para esa persona especial</p>
+            <div class="glass-effect rounded-2xl p-6 mb-8">
+                <p class="text-lg text-gold font-semibold">📍 Cobertura en:</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                    <div class="text-center">
+                        <div class="text-rose text-2xl mb-2">🏙️</div>
+                        <p class="font-medium">Monterrey</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-rose text-2xl mb-2">🌊</div>
+                        <p class="font-medium">Tijuana</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-rose text-2xl mb-2">🏛️</div>
+                        <p class="font-medium">Guadalajara</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-rose text-2xl mb-2">🏛️</div>
+                        <p class="font-medium">CDMX</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-rose text-white px-8 py-3 rounded-full inline-block pulse-gold">
+                <i class="fas fa-truck mr-2"></i>
+                Envíos a domicilio SIN costo extra
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-4xl font-bold text-center mb-16 text-gold">Nuestros Productos</h3>
+            
+            <!-- Rosas Rojas Buchonas -->
+            <div class="mb-16">
+                <h4 class="text-3xl font-bold mb-8 text-rose text-center">🌹 Rosas Rojas Buchonas</h4>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌹</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">50 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Arreglo elegante con 50 rosas rojas premium</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌹🌹</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">100 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Impresionante arreglo con 100 rosas rojas</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌹🌹🌹</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">200 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Espectacular arreglo con 200 rosas rojas</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rosas Rosas Buchonas -->
+            <div class="mb-16">
+                <h4 class="text-3xl font-bold mb-8 text-rose text-center">🌸 Rosas Rosas Buchonas</h4>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌸</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">50 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Delicado arreglo con 50 rosas rosas premium</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌸🌸</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">100 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Hermoso arreglo con 100 rosas rosas</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                    <div class="glass-effect rounded-2xl p-6 hover-lift">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🌸🌸🌸</div>
+                            <h5 class="text-2xl font-bold text-gold mb-2">200 Rosas</h5>
+                            <p class="text-gray-300 mb-4">Magnífico arreglo con 200 rosas rosas</p>
+                            <button class="bg-rose text-white px-6 py-3 rounded-full hover:bg-opacity-80 transition-all">
+                                <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Otras Flores -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <div class="glass-effect rounded-2xl p-6 hover-lift">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🌼</div>
+                        <h5 class="text-xl font-bold text-gold mb-2">Gerberas</h5>
+                        <p class="text-gray-300 mb-4">Coloridas y vibrantes gerberas</p>
+                        <button class="bg-rose text-white px-4 py-2 rounded-full hover:bg-opacity-80 transition-all">
+                            <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                        </button>
+                    </div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 hover-lift">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🌺</div>
+                        <h5 class="text-xl font-bold text-gold mb-2">Peonías</h5>
+                        <p class="text-gray-300 mb-4">Elegantes y fragantes peonías</p>
+                        <button class="bg-rose text-white px-4 py-2 rounded-full hover:bg-opacity-80 transition-all">
+                            <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                        </button>
+                    </div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 hover-lift">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🌻</div>
+                        <h5 class="text-xl font-bold text-gold mb-2">Girasoles</h5>
+                        <p class="text-gray-300 mb-4">Radiantes y alegres girasoles</p>
+                        <button class="bg-rose text-white px-4 py-2 rounded-full hover:bg-opacity-80 transition-all">
+                            <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                        </button>
+                    </div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6 hover-lift">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">💐</div>
+                        <h5 class="text-xl font-bold text-gold mb-2">Personalizados</h5>
+                        <p class="text-gray-300 mb-4">Arreglos únicos a tu medida</p>
+                        <button class="bg-rose text-white px-4 py-2 rounded-full hover:bg-opacity-80 transition-all">
+                            <i class="fab fa-whatsapp mr-2"></i>Ordenar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-4xl font-bold text-center mb-16 text-gold">Contáctanos</h3>
+            <div class="max-w-2xl mx-auto">
+                <div class="glass-effect rounded-2xl p-8">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <a href="https://www.facebook.com/share/17obiGwduK/" target="_blank" 
+                           class="flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white p-6 rounded-xl transition-all hover-lift">
+                            <i class="fab fa-facebook-f text-3xl mr-4"></i>
+                            <div>
+                                <h4 class="text-xl font-bold">Facebook</h4>
+                                <p class="text-sm opacity-80">Síguenos en Facebook</p>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/525633508037" target="_blank" 
+                           class="flex items-center justify-center bg-green-600 hover:bg-green-700 text-white p-6 rounded-xl transition-all hover-lift">
+                            <i class="fab fa-whatsapp text-3xl mr-4"></i>
+                            <div>
+                                <h4 class="text-xl font-bold">WhatsApp</h4>
+                                <p class="text-sm opacity-80">5633508037</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mt-8 text-center">
+                        <div class="bg-rose text-white px-6 py-4 rounded-xl">
+                            <h4 class="text-xl font-bold mb-2">🚚 Envío Gratuito</h4>
+                            <p>Entregas a domicilio sin costo extra en todas nuestras ciudades</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-effect py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <div class="w-8 h-8 bg-rose rounded-full flex items-center justify-center mr-3">
+                    <i class="fas fa-rose text-gold"></i>
+                </div>
+                <h5 class="text-xl font-bold text-gold">Majes Roses</h5>
+            </div>
+            <p class="text-gray-400">© 2024 Majes Roses. Haciendo momentos especiales más hermosos.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add WhatsApp functionality to order buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Ordenar')) {
+                button.addEventListener('click', function() {
+                    const productName = this.closest('.glass-effect').querySelector('h5').textContent;
+                    const message = `Hola! Me interesa ordenar: ${productName}`;
+                    const whatsappUrl = `https://wa.me/525633508037?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, '_blank');
+                });
+            }
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(0, 0, 0, 0.9)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
